@@ -34,7 +34,7 @@ date,campaign,conversion_action,category,conversions,all_conversions
 2026-11-17,Villa Avocado Lembang - Search,Clicks to call,CONTACT,0,3
 2026-11-17,Villa Avocado Lembang - Search,Local actions - Other engagements,ENGAGEMENT,0,387
 2026-11-18,Villa Avocado Lembang - Search,Local actions - Website visits,PAGE_VIEW,0,8
-2026-11-18,Villa Avocado Lembang - Search,Local actions - Directions,GET_DIRECTIONS,0,89
+2026-11-18,Villa Avocado Lembang - Search,Local actions - Directions,GET_DIRECTIONS,0,90
 2026-11-18,Villa Avocado Lembang - Search,Local actions - Other engagements,ENGAGEMENT,0,322
 2026-11-19,Villa Avocado Lembang - Search,Local actions - Website visits,PAGE_VIEW,0,7
 2026-11-19,Villa Avocado Lembang - Search,Local actions - Directions,GET_DIRECTIONS,0,173
@@ -61,11 +61,19 @@ date,campaign,conversion_action,category,conversions,all_conversions
 2026-11-24,Villa Avocado Lembang - Search,Clicks to call,CONTACT,0,4
 2026-11-24,Villa Avocado Lembang - Search,Local actions - Other engagements,ENGAGEMENT,0,483
 2026-11-25,Villa Avocado Lembang - Search,Local actions - Website visits,PAGE_VIEW,0,4
-2026-11-25,Villa Avocado Lembang - Search,Local actions - Directions,GET_DIRECTIONS,0,45
+2026-11-25,Villa Avocado Lembang - Search,Local actions - Directions,GET_DIRECTIONS,0,46
 2026-11-25,Villa Avocado Lembang - Search,Clicks to call,CONTACT,0,3
 2026-11-25,Villa Avocado Lembang - Search,Local actions - Other engagements,ENGAGEMENT,0,337
-2026-11-26,Villa Avocado Lembang - Search,Local actions - Website visits,PAGE_VIEW,0,1
-2026-11-26,Villa Avocado Lembang - Search,Local actions - Directions,GET_DIRECTIONS,0,45
-2026-11-26,Villa Avocado Lembang - Search,Clicks to call,CONTACT,0,2
-2026-11-26,Villa Avocado Lembang - Search,Local actions - Other engagements,ENGAGEMENT,0,38
-2026-11-27,Villa Avocado Lembang - Search,Local actions - Directions,GET_DIRECTIONS,0,7
+2026-11-26,Villa Avocado Lembang - Search,Local actions - Website visits,PAGE_VIEW,0,10
+2026-11-26,Villa Avocado Lembang - Search,Local actions - Directions,GET_DIRECTIONS,0,61
+2026-11-26,Villa Avocado Lembang - Search,Clicks to call,CONTACT,0,5
+2026-11-26,Villa Avocado Lembang - Search,Local actions - Other engagements,ENGAGEMENT,0,362
+2026-11-27,Villa Avocado Lembang - Search,Local actions - Website visits,PAGE_VIEW,0,2
+2026-11-27,Villa Avocado Lembang - Search,Local actions - Directions,GET_DIRECTIONS,0,48
+2026-11-27,Villa Avocado Lembang - Search,Clicks to call,CONTACT,0,3
+2026-11-27,Villa Avocado Lembang - Search,Local actions - Other engagements,ENGAGEMENT,0,265
+2026-11-28,Villa Avocado Lembang - Search,Local actions - Website visits,PAGE_VIEW,0,1
+2026-11-28,Villa Avocado Lembang - Search,Local actions - Directions,GET_DIRECTIONS,0,68
+2026-11-28,Villa Avocado Lembang - Search,Clicks to call,CONTACT,0,1
+2026-11-28,Villa Avocado Lembang - Search,Local actions - Other engagements,ENGAGEMENT,0,26
+2026-11-29,Villa Avocado Lembang - Search,Clicks to call,CONTACT,0,1
