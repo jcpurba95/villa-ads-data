@@ -1,6 +1,6 @@
 {
-  "exportedAt": "2026-12-07T05:28:22.783Z",
-  "today": "2026-12-06",
+  "exportedAt": "2026-12-08T05:28:20.727Z",
+  "today": "2026-12-07",
   "startDate": "2026-11-01",
   "recentDays": 7,
   "account": {
@@ -14,10 +14,10 @@
     {
       "id": "24454025938",
       "name": "Villa Avocado Lembang - Search",
-      "status": "PAUSED",
-      "primaryStatus": "PAUSED",
+      "status": "ENABLED",
+      "primaryStatus": "LIMITED",
       "primaryStatusReasons": [
-        "CAMPAIGN_PAUSED",
+        "BIDDING_STRATEGY_LEARNING",
         "UNKNOWN"
       ],
       "channel": "SEARCH",
