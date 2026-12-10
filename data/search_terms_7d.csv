@@ -1,135 +1,492 @@
 campaign,ad_group,search_term,status,keyword,match_type,impressions,clicks,cost,conversions
-Villa Avocado Lembang - Search,Main Keywords,villa bandung,NONE,villa lembang,BROAD,14,1,0.05,0
-Villa Avocado Lembang - Search,Main Keywords,villa lembang,ADDED,villa lembang,BROAD,12,2,0.1,0
-Villa Avocado Lembang - Search,Main Keywords,villa di lembang,ADDED,villa di lembang,PHRASE,9,1,0.05,0
-Villa Avocado Lembang - Search,Main Keywords,villa cikole kalaras villa jl raya tangkuban parahu no 64 cikole kec lembang kab bandung barat jawa barat 40391 indonesia,NONE,villa lembang,BROAD,7,1,0.05,0
-Villa Avocado Lembang - Search,Main Keywords,villa istana bunga lembang,NONE,villa lembang,BROAD,7,0,0,0
-Villa Avocado Lembang - Search,Main Keywords,villa,NONE,villa istana bunga,BROAD,7,0,0,0
-Villa Avocado Lembang - Search,Main Keywords,istana bunga lembang,NONE,villa lembang,BROAD,6,0,0,0
-Villa Avocado Lembang - Search,Main Keywords,villa putih lembang,NONE,villa lembang,BROAD,6,0,0,0
-Villa Avocado Lembang - Search,Main Keywords,lembang kompleks vila istana bunga jl kolonel masturi no km 09 bandung barat 40559 jawa barat id vila air natural resort,NONE,villa lembang,BROAD,4,2,0.1,0
-Villa Avocado Lembang - Search,Main Keywords,vib lembang,NONE,villa lembang,BROAD,4,0,0,0
-Villa Avocado Lembang - Search,Main Keywords,penginapan di lembang,NONE,villa lembang,BROAD,3,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa lembang,ADDED,villa lembang,BROAD,50,8,0.36,0
+Villa Avocado Lembang - Search,Main Keywords,villa,NONE,villa istana bunga,BROAD,45,1,0.05,0
+Villa Avocado Lembang - Search,Main Keywords,villa,NONE,villa lembang,BROAD,31,1,0.04,0
+Villa Avocado Lembang - Search,Main Keywords,villa bandung,NONE,villa lembang,BROAD,25,2,0.08,0
+Villa Avocado Lembang - Search,Main Keywords,villa istana bunga lembang,NONE,villa lembang,BROAD,25,5,0.15,0
+Villa Avocado Lembang - Search,Main Keywords,villa di lembang,ADDED,villa di lembang,PHRASE,23,2,0.08,0
+Villa Avocado Lembang - Search,Main Keywords,hotel,NONE,villa istana bunga,BROAD,18,1,0.01,0
+Villa Avocado Lembang - Search,Main Keywords,villa putih lembang,NONE,villa lembang,BROAD,17,1,0.05,0
+Villa Avocado Lembang - Search,Main Keywords,hotel near me,NONE,villa lembang,BROAD,16,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa bunga lembang,NONE,villa lembang,BROAD,16,2,0.07,0
+Villa Avocado Lembang - Search,Main Keywords,penginapan terdekat,NONE,villa lembang,BROAD,15,1,0.02,0
+Villa Avocado Lembang - Search,Main Keywords,istana bunga lembang,NONE,villa lembang,BROAD,13,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa istana bunga,ADDED,villa istana bunga,BROAD,13,2,0.1,0
+Villa Avocado Lembang - Search,Main Keywords,villa cikole kalaras villa jl raya tangkuban parahu no 64 cikole kec lembang kab bandung barat jawa barat 40391 indonesia,NONE,villa lembang,BROAD,11,2,0.11,0
+Villa Avocado Lembang - Search,Main Keywords,villa near me,NONE,villa lembang,BROAD,11,2,0.04,0
+Villa Avocado Lembang - Search,Main Keywords,hotel bandung,NONE,villa lembang,BROAD,10,1,0.04,0
+Villa Avocado Lembang - Search,Main Keywords,vib lembang,NONE,villa lembang,BROAD,8,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa amethyst lembang,NONE,villa lembang,BROAD,7,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,lembang kompleks vila istana bunga jl kolonel masturi no km 09 bandung barat 40559 jawa barat id vila air natural resort,NONE,villa lembang,BROAD,6,4,0.19,0
+Villa Avocado Lembang - Search,Main Keywords,villa near me,NONE,villa istana bunga,BROAD,6,1,0.03,0
+Villa Avocado Lembang - Search,Main Keywords,casa villa bandung,NONE,villa lembang,BROAD,5,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,gantole bandung,NONE,villa lembang,BROAD,5,1,0.04,0
+Villa Avocado Lembang - Search,Main Keywords,hotel lembang,NONE,villa lembang,BROAD,5,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,house villa bandung,NONE,villa lembang,BROAD,5,1,0.06,0
+Villa Avocado Lembang - Search,Main Keywords,luma villa lembang,NONE,villa lembang,BROAD,5,1,0.05,0
+Villa Avocado Lembang - Search,Main Keywords,vila lembang,NONE,villa lembang,BROAD,5,1,0.04,0
+Villa Avocado Lembang - Search,Main Keywords,villa di bandung,NONE,villa lembang,BROAD,5,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa kita by kava stay 6h3mf52 karyawangi kec parongpong kab bandung barat jawa barat 40559 indonesia,NONE,villa lembang,BROAD,5,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa lembang asri,NONE,villa lembang,BROAD,5,1,0.05,0
+Villa Avocado Lembang - Search,Main Keywords,villa maribaya lembang,NONE,villa lembang,BROAD,5,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,hotel lembang,NONE,villa lembang bandung,BROAD,5,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa lembang bandung,ADDED,villa lembang bandung,BROAD,5,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,estetik villa bandung,NONE,villa lembang,BROAD,4,1,0.03,0
+Villa Avocado Lembang - Search,Main Keywords,maribaya,NONE,villa lembang,BROAD,4,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,penginapan di lembang,NONE,villa lembang,BROAD,4,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,vila bandung,NONE,villa lembang,BROAD,4,1,0.03,0
+Villa Avocado Lembang - Search,Main Keywords,villa bandung private pool,NONE,villa lembang,BROAD,4,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa chavaminerva,NONE,villa lembang,BROAD,4,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa istana bunga bandung,NONE,villa lembang,BROAD,4,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa terdekat,NONE,villa lembang,BROAD,4,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,goa villa bandung,NONE,villa lembang bandung,BROAD,4,1,0.05,0
+Villa Avocado Lembang - Search,Main Keywords,hotel bandung,NONE,sewa villa lembang,BROAD,4,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa istana bunga lembang,NONE,villa istana bunga,PHRASE,4,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa istana bunga lembang,NONE,villa lembang bandung,PHRASE,4,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa istana bunga lembang,NONE,villa di lembang,PHRASE,4,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa di bandung untuk 20 orang,ADDED,villa di bandung untuk 20 orang,PHRASE,4,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa lembang kapasitas 50 orang,ADDED,villa lembang kapasitas 50 orang,PHRASE,4,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,amethyst villa lembang,NONE,villa lembang,BROAD,3,2,0.1,0
+Villa Avocado Lembang - Search,Main Keywords,borcelle bandung,NONE,villa lembang,BROAD,3,1,0.06,0
+Villa Avocado Lembang - Search,Main Keywords,green forest,NONE,villa lembang,BROAD,3,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,harga villa istana bunga lembang,NONE,villa lembang,BROAD,3,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,hotel di bandung,NONE,villa lembang,BROAD,3,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,hotel di lembang,NONE,villa lembang,BROAD,3,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,hotel lembang bandung,NONE,villa lembang,BROAD,3,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,vila,NONE,villa lembang,BROAD,3,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa 6 kamar di lembang bandung,NONE,villa lembang,BROAD,3,1,0.04,0
 Villa Avocado Lembang - Search,Main Keywords,villa air,NONE,villa lembang,BROAD,3,0,0,0
-Villa Avocado Lembang - Search,Main Keywords,villa lembang asri,NONE,villa lembang,BROAD,3,1,0.05,0
-Villa Avocado Lembang - Search,Main Keywords,villa istana bunga,ADDED,villa istana bunga,BROAD,3,1,0.05,0
+Villa Avocado Lembang - Search,Main Keywords,villa cipaku,NONE,villa lembang,BROAD,3,2,0.1,0
+Villa Avocado Lembang - Search,Main Keywords,villa cottonwood lembang,NONE,villa lembang,BROAD,3,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa dekat lembang park zoo,NONE,villa lembang,BROAD,3,1,0.05,0
+Villa Avocado Lembang - Search,Main Keywords,villa maribaya,NONE,villa lembang,BROAD,3,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa triniti blok i 35 villa triniti blok i no 35 cigugur girang kec parongpong kab bandung barat jawa barat 40559 indonesia,NONE,villa lembang,BROAD,3,1,0.05,0
+Villa Avocado Lembang - Search,Main Keywords,hotel bandung,NONE,villa istana bunga,BROAD,3,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,hotel near me,NONE,villa istana bunga,BROAD,3,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa istana damar,NONE,villa istana bunga,BROAD,3,0,0,0
 Villa Avocado Lembang - Search,Main Keywords,villa sararea,NONE,villa istana bunga,BROAD,3,0,0,0
-Villa Avocado Lembang - Search,Main Keywords,amethyst villa lembang,NONE,villa lembang,BROAD,2,2,0.1,0
-Villa Avocado Lembang - Search,Main Keywords,casa villa bandung,NONE,villa lembang,BROAD,2,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,green forest,NONE,villa lembang bandung,BROAD,3,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,urbanview maribaya lembang bandung jalan maribaya no 93 kayuambon kec lembang kab bandung barat jawa barat 40391 indonesia,NONE,villa lembang bandung,BROAD,3,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa istana bunga lembang,NONE,villa lembang bandung,BROAD,3,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa setiabudi regency bandung,NONE,villa lembang bandung,BROAD,3,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa istana bunga lembang,NONE,villa lembang,PHRASE,3,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa istana bunga lembang,NONE,sewa villa lembang,PHRASE,3,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,agency villa bandung,NONE,villa lembang,BROAD,2,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,amahlanu villa,NONE,villa lembang,BROAD,2,0,0,0
 Villa Avocado Lembang - Search,Main Keywords,castle villa lembang,NONE,villa lembang,BROAD,2,1,0.06,0
-Villa Avocado Lembang - Search,Main Keywords,green forest,NONE,villa lembang,BROAD,2,0,0,0
-Villa Avocado Lembang - Search,Main Keywords,luma villa lembang,NONE,villa lembang,BROAD,2,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,dusun bambu lembang dusun bambu lembang kertawangi kec cisarua kab bandung barat jawa barat 40551 indonesia,NONE,villa lembang,BROAD,2,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,eden villa lembang,NONE,villa lembang,BROAD,2,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,hizam house setiabudi bandung,NONE,villa lembang,BROAD,2,2,0.12,0
+Villa Avocado Lembang - Search,Main Keywords,hotel di dekat bandung kota bandung jawa barat,NONE,villa lembang,BROAD,2,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,istana bunga lembang villa,NONE,villa lembang,BROAD,2,1,0.03,0
+Villa Avocado Lembang - Search,Main Keywords,jalan salvia p1 no 2 bandung barat 40551 jawa barat id villa istana bunga,NONE,villa lembang,BROAD,2,2,0.05,0
+Villa Avocado Lembang - Search,Main Keywords,kala cabin kenari jl puspa kenanga timur no 6b block b5 sukajaya kec lembang west bandung regency west java 40559 indonesia,NONE,villa lembang,BROAD,2,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,komplek villa trinity lembang,NONE,villa lembang,BROAD,2,1,0.02,0
+Villa Avocado Lembang - Search,Main Keywords,la villa bandung,NONE,villa lembang,BROAD,2,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,luxury villa bandung,NONE,villa lembang,BROAD,2,1,0.03,0
+Villa Avocado Lembang - Search,Main Keywords,maharani villa lembang,NONE,villa lembang,BROAD,2,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,montana villa lembang,NONE,villa lembang,BROAD,2,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,omah sae villa bandung,NONE,villa lembang,BROAD,2,0,0,0
 Villa Avocado Lembang - Search,Main Keywords,pemandian air panas private pool bandung,NONE,villa lembang,BROAD,2,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,penginapan dekat dusun bambu,NONE,villa lembang,BROAD,2,1,0.03,0
+Villa Avocado Lembang - Search,Main Keywords,penginapan dekat tangkuban perahu,NONE,villa lembang,BROAD,2,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,penginapan di bandung,NONE,villa lembang,BROAD,2,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,sari ater near me,NONE,villa lembang,BROAD,2,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,sewa villa istana bunga harga terjangkau harga spesial villa istana bunga jl anggrek vii cihanjuang rahayu kec parongpong kabupa,NONE,villa lembang,BROAD,2,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,staycation terdekat,NONE,villa lembang,BROAD,2,0,0,0
 Villa Avocado Lembang - Search,Main Keywords,the haven 3br private pool villa lembang bandung,NONE,villa lembang,BROAD,2,0,0,0
-Villa Avocado Lembang - Search,Main Keywords,villa 6 kamar di lembang bandung,NONE,villa lembang,BROAD,2,0,0,0
-Villa Avocado Lembang - Search,Main Keywords,villa bunga lembang,NONE,villa lembang,BROAD,2,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa alba lembang,NONE,villa lembang,BROAD,2,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa anggrek lembang,NONE,villa lembang,BROAD,2,1,0.05,0
+Villa Avocado Lembang - Search,Main Keywords,villa asri near me,NONE,villa lembang,BROAD,2,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa bandung lembang,NONE,villa lembang,BROAD,2,0,0,0
 Villa Avocado Lembang - Search,Main Keywords,villa cabin bandung,NONE,villa lembang,BROAD,2,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa cempaka lembang,NONE,villa lembang,BROAD,2,0,0,0
 Villa Avocado Lembang - Search,Main Keywords,villa cibodas lembang,NONE,villa lembang,BROAD,2,0,0,0
-Villa Avocado Lembang - Search,Main Keywords,villa cipaku,NONE,villa lembang,BROAD,2,2,0.1,0
-Villa Avocado Lembang - Search,Main Keywords,villa cottonwood lembang,NONE,villa lembang,BROAD,2,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa cihideung lembang,NONE,villa lembang,BROAD,2,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa cikole kalaras,NONE,villa lembang,BROAD,2,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa cikole lembang,NONE,villa lembang,BROAD,2,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa dekat lembang,NONE,villa lembang,BROAD,2,0,0,0
 Villa Avocado Lembang - Search,Main Keywords,villa di bandung untuk 15 orang,NONE,villa lembang,BROAD,2,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa di lembang bandung,NONE,villa lembang,BROAD,2,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa di lembang untuk 15 orang,NONE,villa lembang,BROAD,2,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa di lembang view gunung,NONE,villa lembang,BROAD,2,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa di parongpong,NONE,villa lembang,BROAD,2,1,0.03,0
+Villa Avocado Lembang - Search,Main Keywords,villa dusun bambu lembang,NONE,villa lembang,BROAD,2,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa istana bunga,ADDED,villa lembang,BROAD,2,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa istana bunga lembang bandung,NONE,villa lembang,BROAD,2,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa istana lembang,NONE,villa lembang,BROAD,2,0,0,0
 Villa Avocado Lembang - Search,Main Keywords,villa jadul lembang,NONE,villa lembang,BROAD,2,1,0.05,0
+Villa Avocado Lembang - Search,Main Keywords,villa kayu manis lembang,NONE,villa lembang,BROAD,2,1,0.05,0
+Villa Avocado Lembang - Search,Main Keywords,villa kembar,NONE,villa lembang,BROAD,2,1,0.04,0
+Villa Avocado Lembang - Search,Main Keywords,villa kita by kava stay,NONE,villa lembang,BROAD,2,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa kita by kava stay lembang,NONE,villa lembang,BROAD,2,1,0.04,0
 Villa Avocado Lembang - Search,Main Keywords,villa lembang istana bunga,NONE,villa lembang,BROAD,2,1,0.03,0
-Villa Avocado Lembang - Search,Main Keywords,villa triniti blok i 35 villa triniti blok i no 35 cigugur girang kec parongpong kab bandung barat jawa barat 40559 indonesia,NONE,villa lembang,BROAD,2,1,0.05,0
+Villa Avocado Lembang - Search,Main Keywords,villa n1b,NONE,villa lembang,BROAD,2,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa parongpong,NONE,villa lembang,BROAD,2,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa pinus lembang,NONE,villa lembang,BROAD,2,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa private pool bandung,NONE,villa lembang,BROAD,2,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa seraya lembang,NONE,villa lembang,BROAD,2,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa taman bunga lembang,NONE,villa lembang,BROAD,2,0,0,0
 Villa Avocado Lembang - Search,Main Keywords,villa view bandung,NONE,villa lembang,BROAD,2,0,0,0
-Villa Avocado Lembang - Search,Main Keywords,villa istana damar,NONE,villa istana bunga,BROAD,2,0,0,0
-Villa Avocado Lembang - Search,Main Keywords,villa lembang bandung,ADDED,villa lembang bandung,BROAD,2,0,0,0
-Villa Avocado Lembang - Search,Main Keywords,villa istana bunga lembang,NONE,villa di lembang,PHRASE,2,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,aleya villa,NONE,villa istana bunga,BROAD,2,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,staycation,NONE,villa istana bunga,BROAD,2,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa di bandung,NONE,villa istana bunga,BROAD,2,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa istana bunga lembang,NONE,villa istana bunga,BROAD,2,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa terdekat,NONE,villa istana bunga,BROAD,2,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa ungu,NONE,villa istana bunga,BROAD,2,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,bobocabin,NONE,villa lembang bandung,BROAD,2,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,hotel daerah lembang,NONE,villa lembang bandung,BROAD,2,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,hotel di lembang,NONE,villa lembang bandung,BROAD,2,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,maribaya lembang,NONE,villa lembang bandung,BROAD,2,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,penginapan di dekat bandung kota bandung jawa barat,NONE,villa lembang bandung,BROAD,2,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,suka villa bandung,NONE,villa lembang bandung,BROAD,2,1,0.04,0
+Villa Avocado Lembang - Search,Main Keywords,villa instagramable di bandung,NONE,villa lembang bandung,BROAD,2,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa istana bunga,ADDED,villa lembang bandung,BROAD,2,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,hotel dekat lembang park zoo,NONE,sewa villa lembang,BROAD,2,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,hotel di lembang bandung,NONE,sewa villa lembang,BROAD,2,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,hotel lembang,NONE,sewa villa lembang,BROAD,2,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,hotel near me,NONE,sewa villa lembang,BROAD,2,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa istana bunga lembang,NONE,sewa villa lembang,BROAD,2,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa taman bunga lembang,NONE,villa lembang,PHRASE,2,0,0,0
 Villa Avocado Lembang - Search,Main Keywords,villa istana bunga lembang bandung,NONE,sewa villa lembang,PHRASE,2,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa di bandung untuk 50 orang,ADDED,villa di bandung untuk 50 orang,PHRASE,2,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,6h3m 958 kita villa villa istana bunga karyawangi parongpong west bandung regency west java 40559,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,aldeoz villa,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,bobocabin,NONE,villa lembang,BROAD,1,0,0,0
 Villa Avocado Lembang - Search,Main Keywords,cabin bandung,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,casamara villa,NONE,villa lembang,BROAD,1,0,0,0
 Villa Avocado Lembang - Search,Main Keywords,cottage di lembang,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,cottage dibandung,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,cottonwood exclusive villa,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,cottonwood near me,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,cottonwood villa,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,cv villa lembang vacation,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,damar ningrum near me,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,de marlin's garden villa villa istana bunga,NONE,villa lembang,BROAD,1,0,0,0
 Villa Avocado Lembang - Search,Main Keywords,de villa lembang,NONE,villa lembang,BROAD,1,0,0,0
-Villa Avocado Lembang - Search,Main Keywords,harga villa istana bunga lembang,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,el villa by villa istana bunga,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,el villa lembang,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,farmhouse,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,gantole,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,garden villa bandung,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,goa bandung,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,grit istana bunga villa istana bunga jl kolonel masturi km 9 cihanjuang rahayu kec parongpong bandung 40559 jawa barat,NONE,villa lembang,BROAD,1,0,0,0
 Villa Avocado Lembang - Search,Main Keywords,harga villa istana bunga parongpong,NONE,villa lembang,BROAD,1,0,0,0
-Villa Avocado Lembang - Search,Main Keywords,hotel di lembang,NONE,villa lembang,BROAD,1,0,0,0
-Villa Avocado Lembang - Search,Main Keywords,hotel lembang,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,home in cimenyan,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,home in lembang,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,home in parongpong,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,home stay,NONE,villa lembang,BROAD,1,1,0.03,0
+Villa Avocado Lembang - Search,Main Keywords,hoola villa bandung,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,hotel,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,hotel daerah bandung,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,hotel dekat dusun bambu,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,hotel di bandung yang ada private pool,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,hotel di cikole,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,hotel di dekat lembang park & zoo cihideung kabupaten bandung barat jawa barat,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,hotel dibandung,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,hotel dilembang,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,hotel near me near me,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,hotel paradise,NONE,villa lembang,BROAD,1,0,0,0
 Villa Avocado Lembang - Search,Main Keywords,hotel terdekat dusun bambu,NONE,villa lembang,BROAD,1,0,0,0
-Villa Avocado Lembang - Search,Main Keywords,kala cabin kenari jl puspa kenanga timur no 6b block b5 sukajaya kec lembang west bandung regency west java 40559 indonesia,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,hotel terdekat near me,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,impian villa bandung,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,istana bunga villa,NONE,villa lembang,BROAD,1,1,0.05,0
+Villa Avocado Lembang - Search,Main Keywords,istana di lembang,NONE,villa lembang,BROAD,1,1,0.03,0
+Villa Avocado Lembang - Search,Main Keywords,kala cabin chill villa jl puspa cemp timur iii no 18 cihideung kec lembang kab bandung barat jawa barat 40559 indonesia,NONE,villa lembang,BROAD,1,0,0,0
 Villa Avocado Lembang - Search,Main Keywords,kala cabin kitsune jl puspa kenanga timur no 8b block b5 sukajaya kec lembang west bandung regency west java 40391 indonesia,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,kampung daun villa,NONE,villa lembang,BROAD,1,1,0.03,0
+Villa Avocado Lembang - Search,Main Keywords,kolam renang lembang,NONE,villa lembang,BROAD,1,0,0,0
 Villa Avocado Lembang - Search,Main Keywords,kolam renang villa istana bunga,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,komplek istana bunga lembang,NONE,villa lembang,BROAD,1,1,0.02,0
 Villa Avocado Lembang - Search,Main Keywords,komplek trinity,NONE,villa lembang,BROAD,1,0,0,0
-Villa Avocado Lembang - Search,Main Keywords,maharani villa lembang,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,komplek trinity jl terusan sersan bajuri blok l no 17 bandung barat 40559 jawa barat id villa gardenia,NONE,villa lembang,BROAD,1,1,0.02,0
+Villa Avocado Lembang - Search,Main Keywords,lembang villa,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,mahkota sangkuriang bandung,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,montana villa istana bunga lembang bandung,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,omah villa,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,pemandian air panas private,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,penginapan di dekat bandung kota bandung jawa barat,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,penginapan dilembang,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,penginapan kolam renang,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,penginapan near lembang west bandung regency west java,NONE,villa lembang,BROAD,1,0,0,0
 Villa Avocado Lembang - Search,Main Keywords,pleasant hil villa lembang,NONE,villa lembang,BROAD,1,1,0.05,0
+Villa Avocado Lembang - Search,Main Keywords,pleasant hill villa lembang,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,private pool bandung,NONE,villa lembang,BROAD,1,0,0,0
 Villa Avocado Lembang - Search,Main Keywords,rekomendasi villa bandung private pool,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,rekomendasi villa di bandung,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,rumah stroberi organic farm & family lodge,NONE,villa lembang,BROAD,1,1,0.06,0
+Villa Avocado Lembang - Search,Main Keywords,sabaraya,NONE,villa lembang,BROAD,1,0,0,0
 Villa Avocado Lembang - Search,Main Keywords,salse bandung,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,sariater lembang,NONE,villa lembang,BROAD,1,0,0,0
 Villa Avocado Lembang - Search,Main Keywords,sewa villa di lembang bandung ada kolam renang,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,staycation di bandung,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,suka villa bandung,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,swimming pool hotel,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,tempat staycation di bandung,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,the kynon villa,NONE,villa lembang,BROAD,1,1,0.02,0
+Villa Avocado Lembang - Search,Main Keywords,urbanview maribaya lembang bandung urbanviewmaribaya jl maribaya no 93 kayuambon lembang west bandung regency west java 40391,NONE,villa lembang,BROAD,1,0,0,0
 Villa Avocado Lembang - Search,Main Keywords,vib villa,NONE,villa lembang,BROAD,1,0,0,0
-Villa Avocado Lembang - Search,Main Keywords,vila bandung,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,vila di lembang bandung,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,vila istana bunga,NONE,villa lembang,BROAD,1,0,0,0
 Villa Avocado Lembang - Search,Main Keywords,vila maribaya,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,vila near me,NONE,villa lembang,BROAD,1,0,0,0
 Villa Avocado Lembang - Search,Main Keywords,villa 5 kamar bandung,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa 6 kamar di bandung,NONE,villa lembang,BROAD,1,0,0,0
 Villa Avocado Lembang - Search,Main Keywords,villa 6 kamar di lembang,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa a 07 lembang,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa agung 8008,NONE,villa lembang,BROAD,1,0,0,0
 Villa Avocado Lembang - Search,Main Keywords,villa agung 8008 lembang,NONE,villa lembang,BROAD,1,0,0,0
-Villa Avocado Lembang - Search,Main Keywords,villa bandung private pool,NONE,villa lembang,BROAD,1,0,0,0
-Villa Avocado Lembang - Search,Main Keywords,villa cempaka lembang,NONE,villa lembang,BROAD,1,0,0,0
-Villa Avocado Lembang - Search,Main Keywords,villa chavaminerva,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa air panas bandung,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa aleya istana bunga lembang foto,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa alinda by kava stay,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa alinda c05,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa bandung 40 orang,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa bandung ada kolam renang,NONE,villa lembang,BROAD,1,1,0.06,0
+Villa Avocado Lembang - Search,Main Keywords,villa bandung cozy,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa bandung kota,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa bandung mewah,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa besar bandung,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa besar di bandung,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa besar di lembang,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa beverly hills bandung,NONE,villa lembang,BROAD,1,1,0.04,0
+Villa Avocado Lembang - Search,Main Keywords,villa bunga bandung,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa bunga indah lembang,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa bunga lembang bandung,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa calma lembang,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa casa de valley view,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa cibodas agrowisata lembang,NONE,villa lembang,BROAD,1,0,0,0
 Villa Avocado Lembang - Search,Main Keywords,villa cikole,NONE,villa lembang,BROAD,1,0,0,0
-Villa Avocado Lembang - Search,Main Keywords,villa cikole lembang,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa cimenyan,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa cisarua lembang,NONE,villa lembang,BROAD,1,0,0,0
 Villa Avocado Lembang - Search,Main Keywords,villa d moyan lembang,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa daerah bandung,NONE,villa lembang,BROAD,1,0,0,0
 Villa Avocado Lembang - Search,Main Keywords,villa daerah bandung timur,NONE,villa lembang,BROAD,1,0,0,0
 Villa Avocado Lembang - Search,Main Keywords,villa daerah maribaya lembang,NONE,villa lembang,BROAD,1,1,0.05,0
-Villa Avocado Lembang - Search,Main Keywords,villa di bandung,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa daerah parongpong bandung,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa damar lembang,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa damar ningrum,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa daun lembang,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa di bandung 20 orang,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa di bandung barat,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa di bandung dengan private pool,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa di bandung selatan,NONE,villa lembang,BROAD,1,0,0,0
 Villa Avocado Lembang - Search,Main Keywords,villa di bandung yang ada private pool,NONE,villa lembang,BROAD,1,0,0,0
 Villa Avocado Lembang - Search,Main Keywords,villa di daerah bandung,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa di dekat kecamatan parongpong kabupaten bandung barat jawa barat,NONE,villa lembang,BROAD,1,1,0.03,0
+Villa Avocado Lembang - Search,Main Keywords,villa di dekat lembang kabupaten bandung barat jawa barat,NONE,villa lembang,BROAD,1,1,0.03,0
+Villa Avocado Lembang - Search,Main Keywords,villa di dekat parongpong kabupaten bandung barat jawa barat,NONE,villa lembang,BROAD,1,0,0,0
 Villa Avocado Lembang - Search,Main Keywords,villa di istana bunga lembang,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa di kbp,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa di kota baru parahyangan,NONE,villa lembang,BROAD,1,1,0.05,0
+Villa Avocado Lembang - Search,Main Keywords,villa di lembang 5 kamar,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa di lembang bandung yang ada kolam renang pribadi,NONE,villa lembang,BROAD,1,0,0,0
 Villa Avocado Lembang - Search,Main Keywords,villa di lembang kapasitas 30 orang,NONE,villa lembang,BROAD,1,0,0,0
-Villa Avocado Lembang - Search,Main Keywords,villa di lembang untuk 15 orang,NONE,villa lembang,BROAD,1,0,0,0
-Villa Avocado Lembang - Search,Main Keywords,villa di lembang view gunung,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa di lembang untuk 20 orang,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa di setiabudi bandung,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa di ujung berung,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa dilembang,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa dinar,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa dulang bandung,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa elkaes,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa estetik di lembang,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa gerbera lembang,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa ims kampung daun,NONE,villa lembang,BROAD,1,0,0,0
 Villa Avocado Lembang - Search,Main Keywords,villa in bandung,NONE,villa lembang,BROAD,1,0,0,0
-Villa Avocado Lembang - Search,Main Keywords,villa istana bunga bandung,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa in bandung with private pool,NONE,villa lembang,BROAD,1,0,0,0
 Villa Avocado Lembang - Search,Main Keywords,villa istana bunga dibawah 1 juta,NONE,villa lembang,BROAD,1,0,0,0
-Villa Avocado Lembang - Search,Main Keywords,villa istana bunga lembang bandung,NONE,villa lembang,BROAD,1,0,0,0
-Villa Avocado Lembang - Search,Main Keywords,villa istana lembang,NONE,villa lembang,BROAD,1,0,0,0
-Villa Avocado Lembang - Search,Main Keywords,villa kembar,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa istana bunga lembang parongpong,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa istana bunga parongpong,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa jatinangor,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa kampung gajah lembang,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa kapasitas besar di lembang,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa kayu bandung,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa kecil di bandung,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa kita by kava stay 6h3mf52 karyawangi kec parongpong west bandung regency west java 40559 indonesia,NONE,villa lembang,BROAD,1,2,0.08,0
 Villa Avocado Lembang - Search,Main Keywords,villa kita lembang,NONE,villa lembang,BROAD,1,1,0.05,0
 Villa Avocado Lembang - Search,Main Keywords,villa kita villa istana bunga,NONE,villa lembang,BROAD,1,0,0,0
-Villa Avocado Lembang - Search,Main Keywords,villa maribaya,NONE,villa lembang,BROAD,1,0,0,0
-Villa Avocado Lembang - Search,Main Keywords,villa maribaya lembang,NONE,villa lembang,BROAD,1,0,0,0
-Villa Avocado Lembang - Search,Main Keywords,villa parongpong,NONE,villa lembang,BROAD,1,0,0,0
-Villa Avocado Lembang - Search,Main Keywords,villa private pool bandung,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa kolonel masturi,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa lembang 48,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa lord residence,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa luxury bandung,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa magnolia bandung,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa manoko lembang,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa merah lembang,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa mewah bandung,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa montana lembang,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa near lembang west bandung regency west java,NONE,villa lembang,BROAD,1,1,0.06,0
+Villa Avocado Lembang - Search,Main Keywords,villa near me near me,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa nirmala,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa nisrin lembang,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa oase,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa omah,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa palem istana bunga,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa palem lembang,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa pelangi lembang,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa pesona lembang,NONE,villa lembang,BROAD,1,0,0,0
 Villa Avocado Lembang - Search,Main Keywords,villa private pool di lembang,NONE,villa lembang,BROAD,1,0,0,0
-Villa Avocado Lembang - Search,Main Keywords,villa seraya lembang,NONE,villa lembang,BROAD,1,0,0,0
-Villa Avocado Lembang - Search,Main Keywords,villa taman bunga lembang,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa rekomendasi di bandung,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa santorini lembang,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa suarga loka villa istana damar blok b3 jambudipa kec cisarua kab bandung barat jawa barat 40551 indonesia,NONE,villa lembang,BROAD,1,1,0.06,0
+Villa Avocado Lembang - Search,Main Keywords,villa surya,NONE,villa lembang,BROAD,1,0,0,0
 Villa Avocado Lembang - Search,Main Keywords,villa terakota istana bunga lembang,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa vania lembang,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa vib,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa w 5,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa w 5 lembang,NONE,villa lembang,BROAD,1,0,0,0
 Villa Avocado Lembang - Search,Main Keywords,villa w trinity,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa wisata bandung,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa yang ada di lembang,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,white house lembang,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,万 隆 酒店,NONE,villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,belio villa,NONE,villa istana bunga,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,dream belle,NONE,villa istana bunga,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,dream belle villa,NONE,villa istana bunga,BROAD,1,1,0.01,0
+Villa Avocado Lembang - Search,Main Keywords,dusun bambu,NONE,villa istana bunga,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,green forest,NONE,villa istana bunga,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,hotel cikole,NONE,villa istana bunga,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,hotel di lembang,NONE,villa istana bunga,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,hotel di lembang bandung,NONE,villa istana bunga,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,hotel dilembang,NONE,villa istana bunga,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,hotel lembang,NONE,villa istana bunga,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,hotel near me near me,NONE,villa istana bunga,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,iris garden villa,NONE,villa istana bunga,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,narima hotel,NONE,villa istana bunga,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,penginapan near me,NONE,villa istana bunga,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,rumah kembar lembang,NONE,villa istana bunga,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,sewa villa istana bunga lembang,NONE,villa istana bunga,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,the banyu house 3,NONE,villa istana bunga,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,tropical bliss villa,NONE,villa istana bunga,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,vila,NONE,villa istana bunga,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa alam endah,NONE,villa istana bunga,BROAD,1,0,0,0
 Villa Avocado Lembang - Search,Main Keywords,villa bunga lembang,NONE,villa istana bunga,BROAD,1,0,0,0
-Villa Avocado Lembang - Search,Main Keywords,villa istana bunga lembang,NONE,villa istana bunga,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa cibiru,NONE,villa istana bunga,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa ciwaruga,NONE,villa istana bunga,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa de aurora bandung,NONE,villa istana bunga,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa di banjaran,NONE,villa istana bunga,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa di cimaung,NONE,villa istana bunga,BROAD,1,0,0,0
 Villa Avocado Lembang - Search,Main Keywords,villa istana bunga parongpong,NONE,villa istana bunga,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa lenis,NONE,villa istana bunga,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa mahitala,NONE,villa istana bunga,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa montana lembang,NONE,villa istana bunga,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa private,NONE,villa istana bunga,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa private pool bandung,NONE,villa istana bunga,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villq near me,NONE,villa istana bunga,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,bandung villa private pool,NONE,villa lembang bandung,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,bandung villas id,NONE,villa lembang bandung,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,bobocabin near me,NONE,villa lembang bandung,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,bungalow bandung,NONE,villa lembang bandung,BROAD,1,0,0,0
 Villa Avocado Lembang - Search,Main Keywords,casamora villa bandung,NONE,villa lembang bandung,BROAD,1,0,0,0
-Villa Avocado Lembang - Search,Main Keywords,goa villa bandung,NONE,villa lembang bandung,BROAD,1,0,0,0
-Villa Avocado Lembang - Search,Main Keywords,green forest,NONE,villa lembang bandung,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,cotage di bandung,NONE,villa lembang bandung,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,djourney hotel lembang,NONE,villa lembang bandung,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,du lembang,NONE,villa lembang bandung,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,estetik villa bandung,NONE,villa lembang bandung,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,gantole bandung,NONE,villa lembang bandung,BROAD,1,0,0,0
 Villa Avocado Lembang - Search,Main Keywords,gua villa bandung,NONE,villa lembang bandung,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,hotel bandung,NONE,villa lembang bandung,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,hotel dekat bandung,NONE,villa lembang bandung,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,hotel dekat lembang park zoo,NONE,villa lembang bandung,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,hotel di daerah lembang,NONE,villa lembang bandung,BROAD,1,0,0,0
 Villa Avocado Lembang - Search,Main Keywords,hotel di dekat lembang kabupaten bandung barat jawa barat,NONE,villa lembang bandung,BROAD,1,0,0,0
-Villa Avocado Lembang - Search,Main Keywords,hotel di lembang,NONE,villa lembang bandung,BROAD,1,0,0,0
-Villa Avocado Lembang - Search,Main Keywords,hotel lembang,NONE,villa lembang bandung,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,hotel dilembang,NONE,villa lembang bandung,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,hotel enak di lembang,NONE,villa lembang bandung,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,hotel mewah di lembang,NONE,villa lembang bandung,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,hotel near me,NONE,villa lembang bandung,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,hotel terdekat lembang park zoo,NONE,villa lembang bandung,BROAD,1,0,0,0
 Villa Avocado Lembang - Search,Main Keywords,ilman villa,NONE,villa lembang bandung,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,jasmine cozy villa bandung,NONE,villa lembang bandung,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,kala cabin kitsune jl puspa kenanga timur no 8b block b5 sukajaya kec lembang kab bandung barat jawa barat 40391 indonesia,NONE,villa lembang bandung,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,kol masturi km 9 jawa barat management office villa istana bunga,NONE,villa lembang bandung,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,kolam renang private bandung,NONE,villa lembang bandung,BROAD,1,0,0,0
 Villa Avocado Lembang - Search,Main Keywords,kuma villa bandung jl kumala garden regency no b7 2 sukawarna kec sukajadi sukajadi bandung city west java 40164 indonesia,NONE,villa lembang bandung,BROAD,1,1,0.05,0
+Villa Avocado Lembang - Search,Main Keywords,mahkota sangkuriang bandung,NONE,villa lembang bandung,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,nama nama villa di bandung,NONE,villa lembang bandung,BROAD,1,1,0.03,0
 Villa Avocado Lembang - Search,Main Keywords,novaluxe villa bandung,NONE,villa lembang bandung,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,penginapan bandung,NONE,villa lembang bandung,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,penginapan dekat lembang park and zoo,NONE,villa lembang bandung,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,penginapan di dekat lembang kabupaten bandung barat jawa barat,NONE,villa lembang bandung,BROAD,1,0,0,0
 Villa Avocado Lembang - Search,Main Keywords,penginapan di lembang,NONE,villa lembang bandung,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,private pool bandung,NONE,villa lembang bandung,BROAD,1,0,0,0
 Villa Avocado Lembang - Search,Main Keywords,rumah mewah di lembang,NONE,villa lembang bandung,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,rumah retret lembang,NONE,villa lembang bandung,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,salma guest house lembang,NONE,villa lembang bandung,BROAD,1,1,0.04,0
 Villa Avocado Lembang - Search,Main Keywords,selby villa bandung,NONE,villa lembang bandung,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,sewa villa istana bunga lembang,NONE,villa lembang bandung,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,sunset villa near park zoo,NONE,villa lembang bandung,BROAD,1,0,0,0
 Villa Avocado Lembang - Search,Main Keywords,urbanview maribaya lembang,NONE,villa lembang bandung,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa andaru,NONE,villa lembang bandung,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa cottonwood lembang,NONE,villa lembang bandung,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa di bandung dengan kolam renang air panas,NONE,villa lembang bandung,BROAD,1,0,0,0
 Villa Avocado Lembang - Search,Main Keywords,villa di cikole bandung,NONE,villa lembang bandung,BROAD,1,0,0,0
 Villa Avocado Lembang - Search,Main Keywords,villa di cilengkrang,NONE,villa lembang bandung,BROAD,1,1,0.05,0
-Villa Avocado Lembang - Search,Main Keywords,villa istana bunga lembang,NONE,villa lembang bandung,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa di jalan setiabudi bandung,NONE,villa lembang bandung,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa di setiabudi bandung,NONE,villa lembang bandung,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa istana lembang,NONE,villa lembang bandung,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa kastil istana bunga,NONE,villa lembang bandung,BROAD,1,0,0,0
 Villa Avocado Lembang - Search,Main Keywords,villa lembang 42,NONE,villa lembang bandung,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa makrab bandung,NONE,villa lembang bandung,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa nuansa bandung,NONE,villa lembang bandung,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa setiabudi depan upi,NONE,villa lembang bandung,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa tj,NONE,villa lembang bandung,BROAD,1,0,0,0
 Villa Avocado Lembang - Search,Main Keywords,villa w5 lembang,NONE,villa lembang bandung,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,casa villa bandung,NONE,sewa villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,hotel daerah lembang,NONE,sewa villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,hotel di dekat lembang bandung barat jawa barat,NONE,sewa villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,hotel di dekat lembang kabupaten bandung barat jawa barat,NONE,sewa villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,hotel di lembang,NONE,sewa villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,hotel dilembang,NONE,sewa villa lembang,BROAD,1,1,0.02,0
+Villa Avocado Lembang - Search,Main Keywords,house villa bandung,NONE,sewa villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,oyo lembang,NONE,sewa villa lembang,BROAD,1,0,0,0
 Villa Avocado Lembang - Search,Main Keywords,rumah vintianish lembang,NONE,sewa villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa bandung private pool,NONE,sewa villa lembang,BROAD,1,0,0,0
 Villa Avocado Lembang - Search,Main Keywords,villa dengan view bagus di lembang,NONE,sewa villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa di lembang,ADDED,sewa villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa di lembang untuk 15 orang,NONE,sewa villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa gardenia bandung,NONE,sewa villa lembang,BROAD,1,0,0,0
 Villa Avocado Lembang - Search,Main Keywords,villa istana bunga,ADDED,sewa villa lembang,BROAD,1,0,0,0
 Villa Avocado Lembang - Search,Main Keywords,villa istana bunga bandung,NONE,sewa villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa kastil,NONE,sewa villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa kita by kava stay lembang,NONE,sewa villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa lembang asri,NONE,sewa villa lembang,BROAD,1,0,0,0
 Villa Avocado Lembang - Search,Main Keywords,villa new ims,NONE,sewa villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa putih lembang,NONE,sewa villa lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,amethyst villa lembang,NONE,villa lembang,PHRASE,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,bantal guling villa,NONE,villa lembang,PHRASE,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa baru di lembang,NONE,villa lembang,PHRASE,1,0,0,0
 Villa Avocado Lembang - Search,Main Keywords,villa bunga lembang,NONE,villa lembang,PHRASE,1,0,0,0
-Villa Avocado Lembang - Search,Main Keywords,villa istana bunga lembang,NONE,villa istana bunga,PHRASE,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa istana bunga lembang bandung,NONE,villa lembang,PHRASE,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa putih lembang,NONE,villa lembang,PHRASE,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa bunga bandung,NONE,villa istana bunga,PHRASE,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa bunga lembang bandung,NONE,villa istana bunga,PHRASE,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,cottonwood villa rotensia lembang,NONE,villa lembang bandung,PHRASE,1,0,0,0
 Villa Avocado Lembang - Search,Main Keywords,solitude tahura villa bandung jl buniwangi no 188 mekarwangi kec lembang kab bandung barat jawa barat 40391 indonesia,NONE,villa lembang bandung,PHRASE,1,1,0.05,0
 Villa Avocado Lembang - Search,Main Keywords,villa cottonwood lembang,NONE,villa lembang bandung,PHRASE,1,0,0,0
 Villa Avocado Lembang - Search,Main Keywords,villa dengan view bagus di lembang,NONE,villa lembang bandung,PHRASE,1,0,0,0
 Villa Avocado Lembang - Search,Main Keywords,villa istana bunga,ADDED,villa lembang bandung,PHRASE,1,0,0,0
-Villa Avocado Lembang - Search,Main Keywords,villa istana bunga lembang,NONE,villa lembang bandung,PHRASE,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa istana lembang,NONE,villa lembang bandung,PHRASE,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa kita by kava stay lembang,NONE,villa lembang bandung,PHRASE,1,0,0,0
 Villa Avocado Lembang - Search,Main Keywords,villa trinity bandung,NONE,villa lembang bandung,PHRASE,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,azura villa bandung,NONE,villa di lembang,PHRASE,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,montana villa istana bunga lembang bandung,NONE,villa di lembang,PHRASE,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,penginapan villa di lembang,NONE,villa di lembang,PHRASE,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,sewa villa di lembang bandung,NONE,villa di lembang,PHRASE,1,0,0,0
 Villa Avocado Lembang - Search,Main Keywords,villa bunga lembang,NONE,villa di lembang,PHRASE,1,0,0,0
 Villa Avocado Lembang - Search,Main Keywords,villa castle lembang,NONE,villa di lembang,PHRASE,1,0,0,0
 Villa Avocado Lembang - Search,Main Keywords,villa kembar parongpong,NONE,villa di lembang,PHRASE,1,0,0,0
 Villa Avocado Lembang - Search,Main Keywords,villa kita by kava stay lembang,NONE,villa di lembang,PHRASE,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa palem lembang,NONE,villa di lembang,PHRASE,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa w trinity,NONE,villa di lembang,PHRASE,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,istana bunga lembang,NONE,sewa villa lembang,PHRASE,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa ananda bandung,NONE,sewa villa lembang,PHRASE,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa cottonwood lembang,NONE,sewa villa lembang,PHRASE,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa di lembang 5 kamar,NONE,sewa villa lembang,PHRASE,1,0,0,0
 Villa Avocado Lembang - Search,Main Keywords,villa istana bunga,ADDED,sewa villa lembang,PHRASE,1,0,0,0
-Villa Avocado Lembang - Search,Main Keywords,villa di bandung untuk 20 orang,ADDED,villa di bandung untuk 20 orang,PHRASE,1,0,0,0
-Villa Avocado Lembang - Search,Main Keywords,villa di bandung untuk 50 orang,ADDED,villa di bandung untuk 50 orang,PHRASE,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa lembang,ADDED,sewa villa lembang,PHRASE,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa di lembang untuk 30 orang,ADDED,villa di lembang untuk 30 orang,PHRASE,1,1,0.04,0
+Villa Avocado Lembang - Search,Main Keywords,rumah retret lembang,NONE,villa gathering lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa bunga lembang,NONE,villa gathering lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa istana bunga lembang,NONE,villa gathering lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa lembang 50 orang,ADDED,villa lembang 50 orang,PHRASE,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,cikole penginapan,NONE,tempat retret lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,hotel di lembang bandung,NONE,tempat retret lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,hotel lembang,NONE,tempat retret lembang,BROAD,1,0,0,0
+Villa Avocado Lembang - Search,Main Keywords,villa kamala bandung,NONE,tempat retret lembang,BROAD,1,0,0,0
